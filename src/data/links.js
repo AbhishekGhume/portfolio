@@ -5,4 +5,4 @@ export const EMAIL = 'ghumeabhi04@gmail.com';
 
 // Résumé — served from a dedicated self-hosted subdomain so the link stays
 // stable and the underlying PDF can be updated without a code change.
-export const RESUME_URL = 'https://drive.google.com/file/d/13_g-vMRI0XeV3BKJHnbE187DhMh9RVdl/view?usp=sharing';
+export const RESUME_URL = 'https://drive.google.com/file/d/1-OWHZ0AMjaMLqDKTr42uZPGxkunYxNcT/view?usp=sharing';
